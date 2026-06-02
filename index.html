@@ -15,6 +15,8 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="equipment.css" />
+    <link rel="stylesheet" href="learning-detail.css" />
   </head>
   <body>
     <header class="site-header">
@@ -25,6 +27,7 @@
       <button class="menu-button" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
       <nav class="main-nav" aria-label="주요 메뉴">
         <a href="#start">처음 시작</a>
+        <a href="#equipment">장비 백과</a>
         <a href="#swing">치는 방법</a>
         <a href="#rules">필수 규칙</a>
         <a href="#practice">연습 계획</a>
@@ -108,6 +111,30 @@
             <div class="green map-zone"><b>3. 퍼팅 그린</b><span>공을 굴려 홀에 넣어요 ⛳</span></div>
           </div>
         </div>
+        <div class="knowledge-grid">
+          <article class="knowledge-panel">
+            <p class="card-label">SCORE WORDS</p>
+            <h3>점수 이름을 알아봐요</h3>
+            <div class="mini-table">
+              <div><b>-2</b><span>이글</span><small>파보다 2타 적게</small></div>
+              <div><b>-1</b><span>버디</span><small>파보다 1타 적게</small></div>
+              <div><b>0</b><span>파</span><small>기준 타수와 같게</small></div>
+              <div><b>+1</b><span>보기</span><small>파보다 1타 많게</small></div>
+              <div><b>+2</b><span>더블 보기</span><small>파보다 2타 많게</small></div>
+            </div>
+            <p class="panel-note">초보자는 점수보다 안전하게 끝까지 플레이하는 것이 먼저예요. 보기를 해도 충분히 멋진 시작입니다.</p>
+          </article>
+          <article class="knowledge-panel">
+            <p class="card-label">BALL LIE</p>
+            <h3>공이 놓인 곳도 중요해요</h3>
+            <div class="lie-list">
+              <div><b>페어웨이</b><span>잔디가 짧아 치기 편해요.</span></div>
+              <div><b>러프</b><span>풀이 길어요. 욕심내지 말고 안전한 곳으로 보내요.</span></div>
+              <div><b>벙커</b><span>모래가 있는 곳이에요. 모래 규칙을 먼저 확인해요.</span></div>
+              <div><b>그린</b><span>잔디가 아주 짧아요. 퍼터로 부드럽게 굴려요.</span></div>
+            </div>
+          </article>
+        </div>
       </section>
 
       <section id="equipment" class="equipment-section">
@@ -128,6 +155,133 @@
               <article><strong>03</strong><div><h3>웨지</h3><p>그린 주변에서 공을 짧고 높게 보내요.</p></div></article>
               <article><strong>04</strong><div><h3>퍼터</h3><p>그린 위에서 공을 굴려 홀에 넣어요.</p></div></article>
             </div>
+          </div>
+        </div>
+        <div class="section-shell equipment-library">
+          <div class="equipment-intro">
+            <div>
+              <p class="eyebrow">CLUB ENCYCLOPEDIA</p>
+              <h2>골프채 가방 속을 자세히 살펴봐요</h2>
+              <p>골프채는 모두 공을 치는 도구지만, 공을 보내는 높이와 거리가 달라요. 긴 채는 멀리 보내기 좋고, 짧은 채는 가까운 목표에 정확히 보내기 좋아요.</p>
+            </div>
+            <aside>
+              <b>공식 경기에서는 최대 14개</b>
+              <p>USGA 규칙 4.1b에 따라 라운드 중 가질 수 있는 골프채는 최대 14개예요. 더 적게 가져가도 괜찮아요. 처음 배우는 사람은 7~10개만 있어도 충분합니다.</p>
+              <a href="https://www.usga.org/content/usga/home-page/rules-hub/topics/clubs.html/1000" target="_blank" rel="noopener">USGA 골프채 규칙 보기 ↗</a>
+            </aside>
+          </div>
+
+          <div class="club-family-grid">
+            <article class="club-family driver-family">
+              <div class="family-top"><span>01</span><small>가장 멀리</small></div>
+              <h3>드라이버</h3>
+              <p>헤드가 가장 크고 샤프트가 긴 채예요. 티 위에 올린 공을 멀리 보내는 첫 샷에 주로 사용해요.</p>
+              <dl>
+                <div><dt>언제?</dt><dd>파 4, 파 5 홀의 첫 샷</dd></div>
+                <div><dt>특징</dt><dd>멀리 가지만 방향 맞히기는 어려워요</dd></div>
+                <div><dt>초보 팁</dt><dd>처음에는 세게 치지 말고 중앙 맞히기</dd></div>
+              </dl>
+            </article>
+            <article class="club-family wood-family">
+              <div class="family-top"><span>02</span><small>멀리, 조금 더 쉽게</small></div>
+              <h3>페어웨이 우드</h3>
+              <p>드라이버보다 헤드는 작지만 공을 멀리 보낼 수 있어요. 번호가 작을수록 보통 더 멀리 가요.</p>
+              <dl>
+                <div><dt>종류</dt><dd>3번 우드, 5번 우드, 7번 우드</dd></div>
+                <div><dt>언제?</dt><dd>긴 홀의 두 번째 샷, 티샷</dd></div>
+                <div><dt>초보 팁</dt><dd>3번보다 5번·7번 우드가 편할 수 있어요</dd></div>
+              </dl>
+            </article>
+            <article class="club-family hybrid-family">
+              <div class="family-top"><span>03</span><small>어려운 아이언 대신</small></div>
+              <h3>하이브리드 · 유틸리티</h3>
+              <p>우드와 아이언의 장점을 섞은 채예요. 긴 아이언보다 공을 띄우기 쉬워 초보자에게 든든해요.</p>
+              <dl>
+                <div><dt>종류</dt><dd>3번, 4번, 5번 하이브리드</dd></div>
+                <div><dt>언제?</dt><dd>긴 거리, 풀이 조금 긴 러프</dd></div>
+                <div><dt>초보 팁</dt><dd>4·5번 아이언 대신 사용해 보세요</dd></div>
+              </dl>
+            </article>
+            <article class="club-family iron-family">
+              <div class="family-top"><span>04</span><small>가장 자주</small></div>
+              <h3>아이언</h3>
+              <p>목표까지 알맞은 거리를 보내는 기본 채예요. 번호마다 길이와 각도가 달라 거리도 달라져요.</p>
+              <dl>
+                <div><dt>긴 아이언</dt><dd>4~5번: 멀리 가지만 어려워요</dd></div>
+                <div><dt>중간 아이언</dt><dd>6~7번: 연습하기 좋은 기본 채</dd></div>
+                <div><dt>짧은 아이언</dt><dd>8~9번: 가까운 목표를 노려요</dd></div>
+              </dl>
+            </article>
+            <article class="club-family wedge-family">
+              <div class="family-top"><span>05</span><small>짧고 섬세하게</small></div>
+              <h3>웨지</h3>
+              <p>아이언보다 공을 높게 띄우기 쉬운 짧은 채예요. 그린 주변에서 점수를 줄이는 데 중요해요.</p>
+              <dl>
+                <div><dt>PW</dt><dd>피칭 웨지: 비교적 긴 짧은 샷</dd></div>
+                <div><dt>GW · AW</dt><dd>갭·어프로치 웨지: 거리 사이를 채워요</dd></div>
+                <div><dt>SW · LW</dt><dd>샌드·롭 웨지: 높고 짧게 보내요</dd></div>
+              </dl>
+            </article>
+            <article class="club-family putter-family">
+              <div class="family-top"><span>06</span><small>홀에 쏙</small></div>
+              <h3>퍼터</h3>
+              <p>그린 위에서 공을 굴리는 채예요. 모양보다 내가 편하게 방향을 맞힐 수 있는지가 중요해요.</p>
+              <dl>
+                <div><dt>블레이드형</dt><dd>작고 단순한 전통 모양</dd></div>
+                <div><dt>말렛형</dt><dd>헤드가 넓어 방향을 보기 편해요</dd></div>
+                <div><dt>초보 팁</dt><dd>직접 잡고 편한 길이를 고르세요</dd></div>
+              </dl>
+            </article>
+          </div>
+
+          <div class="iron-guide">
+            <div class="guide-copy">
+              <p class="card-label">숫자의 비밀</p>
+              <h3>아이언 번호가 커지면<br />공은 더 높고 짧게 가요</h3>
+              <p>같은 사람이 비슷한 힘으로 쳐도 채마다 결과가 달라요. 거리는 사람과 채에 따라 달라지므로 아래 숫자는 외우지 말고 흐름만 익혀요.</p>
+            </div>
+            <div class="iron-scale" aria-label="아이언 번호별 거리와 탄도 차이">
+              <div><b>4</b><span>긴 거리</span><i style="height:30%"></i></div>
+              <div><b>5</b><span></span><i style="height:38%"></i></div>
+              <div><b>6</b><span></span><i style="height:47%"></i></div>
+              <div class="recommended"><b>7</b><span>연습 추천</span><i style="height:57%"></i></div>
+              <div><b>8</b><span></span><i style="height:68%"></i></div>
+              <div><b>9</b><span>짧은 거리</span><i style="height:80%"></i></div>
+              <div><b>PW</b><span>더 높게</span><i style="height:92%"></i></div>
+            </div>
+          </div>
+
+          <div class="golf-words">
+            <div class="section-heading left">
+              <p class="eyebrow">EASY WORDS</p>
+              <h2>장비 설명에서 자주 만나는 말</h2>
+              <p>처음부터 숫자를 외울 필요는 없어요. 채를 고를 때 이런 뜻이라는 것만 알아두세요.</p>
+            </div>
+            <div class="word-grid">
+              <article><b>로프트</b><span>클럽 페이스가 뒤로 누운 각도예요.</span><p>보통 각도가 클수록 공이 더 높고 짧게 가요.</p></article>
+              <article><b>샤프트</b><span>손잡이와 헤드를 잇는 긴 막대예요.</span><p>길이, 무게, 휘어지는 정도가 나에게 맞아야 해요.</p></article>
+              <article><b>플렉스</b><span>샤프트가 얼마나 잘 휘는지 나타내요.</span><p>힘이 세다고 무조건 단단한 샤프트가 좋은 것은 아니에요.</p></article>
+              <article><b>바운스</b><span>웨지 바닥이 잔디나 모래를 빠져나오게 돕는 각도예요.</span><p>처음에는 코치나 매장 전문가와 고르는 것이 좋아요.</p></article>
+              <article><b>그립</b><span>손으로 잡는 고무 부분이에요.</span><p>너무 굵거나 미끄러우면 편하게 휘두르기 어려워요.</p></article>
+              <article><b>캐리</b><span>공이 날아가 처음 땅에 닿을 때까지의 거리예요.</span><p>굴러간 거리인 런과 구별하면 코스 공략이 쉬워져요.</p></article>
+            </div>
+          </div>
+
+          <div class="starter-bag">
+            <div>
+              <p class="card-label">BEGINNER BAG</p>
+              <h3>처음 가방은 가볍게 시작해요</h3>
+              <p>실력이 늘면 필요한 채를 하나씩 더해도 늦지 않아요. 어린이는 키와 힘에 맞는 주니어용 길이를 사용하세요. 어른용 채를 짧게 잡는 것만으로는 충분하지 않을 수 있어요.</p>
+            </div>
+            <ol>
+              <li><span>1</span><b>드라이버</b><small>티샷 연습용</small></li>
+              <li><span>2</span><b>5번 우드 또는 하이브리드</b><small>긴 거리용</small></li>
+              <li><span>3</span><b>7번 아이언</b><small>기본 스윙 연습용</small></li>
+              <li><span>4</span><b>9번 아이언</b><small>짧은 거리용</small></li>
+              <li><span>5</span><b>PW · SW</b><small>그린 주변용</small></li>
+              <li><span>6</span><b>퍼터</b><small>퍼팅용</small></li>
+            </ol>
+            <div class="shopping-note"><b>처음 구매할 때</b><span>브랜드보다 길이와 무게가 내 몸에 맞는지 먼저 확인하세요. 가능하면 빌려서 연습하거나 시타한 뒤 고르는 것이 좋아요.</span></div>
           </div>
         </div>
       </section>
@@ -163,6 +317,31 @@
             <h3>숙이기: 엉덩이를 살짝 뒤로</h3>
             <p>등을 둥글게 말지 말고, 인사하듯 몸을 숙여요. 무릎은 편안하게 조금만 굽혀요.</p>
           </article>
+        </div>
+        <div class="setup-detail">
+          <div>
+            <p class="card-label">BALL POSITION</p>
+            <h3>채가 달라지면 공 위치도 조금 달라져요</h3>
+            <p>오른손잡이 기준이에요. 처음에는 7번 아이언으로 가운데 근처에서 연습하면 이해하기 쉬워요.</p>
+          </div>
+          <div class="ball-position-list">
+            <article><b>드라이버</b><span class="position-line driver-ball"><i></i></span><small>왼발 뒤꿈치 안쪽 가까이</small></article>
+            <article><b>7번 아이언</b><span class="position-line iron-ball"><i></i></span><small>두 발의 가운데보다 공 하나 왼쪽</small></article>
+            <article><b>웨지</b><span class="position-line wedge-ball"><i></i></span><small>두 발의 가운데 가까이</small></article>
+          </div>
+        </div>
+
+        <div class="mistake-panel">
+          <div>
+            <p class="card-label">COMMON MISTAKES</p>
+            <h3>공이 잘 맞지 않을 때 먼저 확인해요</h3>
+          </div>
+          <div class="mistake-grid">
+            <article><b>힘을 너무 많이 줬나요?</b><p>손과 어깨의 힘을 조금 빼고 작은 스윙으로 다시 시작해요.</p></article>
+            <article><b>공만 내려다보고 있나요?</b><p>공을 맞힌 뒤에도 몸이 자연스럽게 목표 쪽을 보도록 끝까지 움직여요.</p></article>
+            <article><b>균형을 잃었나요?</b><p>발을 편안하게 벌리고, 스윙이 끝난 뒤 3초 동안 멈춰 보세요.</p></article>
+            <article><b>매번 다른 채를 쓰나요?</b><p>처음에는 7번 아이언 하나로 같은 동작을 반복하는 것이 좋아요.</p></article>
+          </div>
         </div>
 
         <div class="swing-panel">
