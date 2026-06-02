@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="골프를 처음 배우는 어린이와 어른을 위한 쉬운 골프 입문 교실"
+    />
+    <title>첫 티샷 | 누구나 이해하는 골프 교실</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="첫 티샷 홈">
+        <span class="brand-mark">⛳</span>
+        <span><strong>첫 티샷</strong><small>누구나 이해하는 골프 교실</small></span>
+      </a>
+      <button class="menu-button" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#start">처음 시작</a>
+        <a href="#swing">치는 방법</a>
+        <a href="#rules">필수 규칙</a>
+        <a href="#practice">연습 계획</a>
+        <a href="#quiz">퀴즈</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <img src="assets/images/golf-beginner-hero.png" alt="연습장에서 코치와 함께 골프를 배우는 어린이" />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">GOLF STARTER CLASS</p>
+          <h1>골프는 작은 공을<br /><span>차분하게</span> 보내는 놀이예요.</h1>
+          <p>골프채를 처음 잡아도 괜찮아요. 안전부터 첫 라운드까지, 쉬운 말과 그림으로 하나씩 배워 봐요.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#start">5분 만에 시작하기</a>
+            <a class="button ghost" href="#practice">7일 연습표 보기</a>
+          </div>
+        </div>
+        <div class="hero-note">
+          <strong>오늘의 한마디</strong>
+          <span>세게 치기보다, 같은 동작을 천천히 반복해요.</span>
+        </div>
+      </section>
+
+      <section class="quick-guide section-shell">
+        <div class="section-heading compact">
+          <p class="eyebrow">START HERE</p>
+          <h2>무엇부터 볼까요?</h2>
+        </div>
+        <div class="quick-grid">
+          <a class="quick-card mint" href="#start"><b>01</b><span>골프가 뭐예요?</span><small>경기 방식과 코스 알기</small></a>
+          <a class="quick-card yellow" href="#equipment"><b>02</b><span>무엇이 필요해요?</span><small>골프채와 준비물 알기</small></a>
+          <a class="quick-card coral" href="#swing"><b>03</b><span>어떻게 쳐요?</span><small>잡기, 서기, 스윙하기</small></a>
+          <a class="quick-card blue" href="#rules"><b>04</b><span>규칙이 어려워요</span><small>자주 쓰는 규칙만 알기</small></a>
+        </div>
+      </section>
+
+      <section id="start" class="section-shell lesson-section">
+        <div class="section-heading">
+          <p class="eyebrow">LESSON 01</p>
+          <h2>골프는 어떤 운동일까요?</h2>
+          <p>공을 홀에 넣을 때까지 몇 번 쳤는지 세는 운동이에요. 적게 칠수록 잘한 거예요.</p>
+        </div>
+        <div class="story-grid">
+          <article class="big-card score-card">
+            <div>
+              <p class="card-label">가장 쉬운 설명</p>
+              <h3>출발점에서 구멍까지,<br />공을 조금씩 보내요.</h3>
+              <p>한 번 친 것을 <b>1타</b>라고 불러요. 보통 18개의 홀을 돌지만, 처음에는 9홀이나 짧은 연습 코스도 좋아요.</p>
+            </div>
+            <div class="score-demo" aria-label="파 4 홀에서 5번 친 예시">
+              <span>출발</span><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><span>⛳ 홀</span>
+            </div>
+          </article>
+          <article class="tip-card">
+            <span class="tip-icon">◎</span>
+            <h3>파(Par)가 뭐예요?</h3>
+            <p>그 홀을 마치기 좋은 기준 타수예요. 파 4 홀을 4번 만에 끝내면 <b>파</b>예요.</p>
+          </article>
+          <article class="tip-card">
+            <span class="tip-icon">＋</span>
+            <h3>보기(Bogey)는요?</h3>
+            <p>기준보다 한 번 더 친 거예요. 파 4 홀을 5번 만에 끝내면 <b>보기</b>예요.</p>
+          </article>
+        </div>
+
+        <div class="course-map">
+          <div class="map-copy">
+            <p class="card-label">한 홀 여행 지도</p>
+            <h3>공은 이런 길을 지나가요</h3>
+            <p>좋은 점수보다 중요한 것은 다음에 치기 편한 곳으로 공을 보내는 일이에요.</p>
+          </div>
+          <div class="hole-map" aria-label="골프 코스 구성 그림">
+            <div class="tee-area map-zone"><b>1. 티잉 구역</b><span>첫 샷을 하는 곳</span></div>
+            <div class="fairway map-zone"><b>2. 페어웨이</b><span>잔디가 짧은 좋은 길</span></div>
+            <div class="rough map-zone"><b>러프</b><span>풀이 긴 곳</span></div>
+            <div class="bunker map-zone"><b>벙커</b><span>모래가 있는 곳</span></div>
+            <div class="penalty map-zone"><b>페널티 구역</b><span>빨간·노란 말뚝을 확인</span></div>
+            <div class="green map-zone"><b>3. 퍼팅 그린</b><span>공을 굴려 홀에 넣어요 ⛳</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="equipment" class="equipment-section">
+        <div class="section-shell split-layout">
+          <div class="equipment-photo">
+            <img src="assets/images/golf-equipment-flatlay.png" alt="잔디 위에 놓인 드라이버, 아이언, 웨지, 퍼터, 골프공과 장갑" />
+            <span class="photo-badge">처음에는<br /><b>모두 살 필요 없어요!</b></span>
+          </div>
+          <div>
+            <div class="section-heading left">
+              <p class="eyebrow">LESSON 02</p>
+              <h2>골프채는 역할이 달라요</h2>
+              <p>처음에는 네 종류만 구별해도 충분해요. 연습장 채를 빌려 써도 좋아요.</p>
+            </div>
+            <div class="club-list">
+              <article><strong>01</strong><div><h3>드라이버</h3><p>멀리 보내는 채. 주로 첫 샷에서 사용해요.</p></div></article>
+              <article><strong>02</strong><div><h3>아이언</h3><p>목표까지 알맞은 거리를 보내는 기본 채예요.</p></div></article>
+              <article><strong>03</strong><div><h3>웨지</h3><p>그린 주변에서 공을 짧고 높게 보내요.</p></div></article>
+              <article><strong>04</strong><div><h3>퍼터</h3><p>그린 위에서 공을 굴려 홀에 넣어요.</p></div></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="swing" class="section-shell lesson-section">
+        <div class="section-heading">
+          <p class="eyebrow">LESSON 03</p>
+          <h2>좋은 샷은 준비 동작에서 시작해요</h2>
+          <p>오른손잡이 기준이에요. 왼손잡이는 좌우를 반대로 생각하면 됩니다. 처음에는 공 없이 천천히 연습해요.</p>
+        </div>
+        <div class="setup-grid">
+          <article class="setup-card">
+            <div class="setup-visual grip-visual" aria-label="골프채를 부드럽게 잡는 그림">
+              <span class="club-line"></span><span class="hand one">왼손</span><span class="hand two">오른손</span>
+            </div>
+            <p class="card-label">STEP 1</p>
+            <h3>잡기: 힘은 10점 중 4점</h3>
+            <p>손바닥보다 손가락으로 가볍게 감싸요. 치약이 조금도 나오지 않게 잡는 느낌이면 좋아요.</p>
+          </article>
+          <article class="setup-card">
+            <div class="setup-visual stance-visual" aria-label="발을 어깨너비로 벌리고 서는 그림">
+              <span class="person-head"></span><span class="person-body"></span><span class="person-leg left-leg"></span><span class="person-leg right-leg"></span><span class="foot left-foot"></span><span class="foot right-foot"></span><i></i>
+            </div>
+            <p class="card-label">STEP 2</p>
+            <h3>서기: 기차 선로처럼 나란히</h3>
+            <p>발은 어깨너비만큼 벌려요. 발끝, 무릎, 어깨가 목표 방향과 나란하면 좋아요.</p>
+          </article>
+          <article class="setup-card">
+            <div class="setup-visual posture-visual" aria-label="무릎을 살짝 굽힌 골프 자세 그림">
+              <span class="person-head"></span><span class="body-bent"></span><span class="bent-leg one"></span><span class="bent-leg two"></span><span class="club-bent"></span><i>●</i>
+            </div>
+            <p class="card-label">STEP 3</p>
+            <h3>숙이기: 엉덩이를 살짝 뒤로</h3>
+            <p>등을 둥글게 말지 말고, 인사하듯 몸을 숙여요. 무릎은 편안하게 조금만 굽혀요.</p>
+          </article>
+        </div>
+
+        <div class="swing-panel">
+          <div class="section-heading left">
+            <p class="eyebrow">ONE, TWO, THREE</p>
+            <h2>스윙은 크게 휘두르는 시계추예요</h2>
+            <p>공을 때리려고 급하게 힘주지 마세요. 몸의 중심을 지키고 부드럽게 움직여요.</p>
+          </div>
+          <div class="swing-steps">
+            <article><span>1</span><div><h3>뒤로 천천히</h3><p>채와 몸이 함께 움직여요. 머리는 크게 흔들지 않아요.</p></div></article>
+            <article><span>2</span><div><h3>공을 지나가요</h3><p>공만 때리기보다 잔디 위를 쓸고 지나간다고 생각해요.</p></div></article>
+            <article><span>3</span><div><h3>끝까지 균형 잡기</h3><p>가슴은 목표를 보고, 3초 동안 넘어지지 않으면 성공!</p></div></article>
+          </div>
+          <div class="coach-note"><b>코치의 팁</b> 처음에는 허리 높이까지만 움직이는 작은 스윙으로 공을 맞혀 보세요.</div>
+        </div>
+
+        <div class="short-game-grid">
+          <article>
+            <span class="short-icon">↗</span>
+            <h3>칩샷</h3>
+            <p>그린 가까이에서 살짝 띄운 뒤 굴리는 샷이에요. 팔을 크게 움직이지 않아요.</p>
+          </article>
+          <article>
+            <span class="short-icon">→</span>
+            <h3>퍼팅</h3>
+            <p>퍼터로 공을 굴려요. 홀보다 얼마나 멀리 보내야 하는지 거리감을 먼저 익혀요.</p>
+          </article>
+          <article>
+            <span class="short-icon">⌁</span>
+            <h3>벙커샷</h3>
+            <p>모래 안의 공을 꺼내는 샷이에요. 처음에는 코치와 함께 연습하는 것이 좋아요.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="rules" class="rules-section">
+        <div class="section-shell">
+          <div class="section-heading">
+            <p class="eyebrow">LESSON 04</p>
+            <h2>처음 라운드에서 꼭 필요한 규칙 8가지</h2>
+            <p>규칙은 혼내기 위한 것이 아니에요. 모두가 같은 조건에서 즐겁고 안전하게 경기하기 위한 약속이에요.</p>
+          </div>
+          <div class="rule-grid">
+            <details open><summary><b>01</b><span>공은 있는 그대로 쳐요</span><i>＋</i></summary><p>대부분의 장소에서는 공을 더 좋은 곳으로 옮기지 않고, 멈춘 자리에서 쳐요. 움직이면 규칙에 따라 다시 놓거나 벌타를 받을 수 있어요.</p></details>
+            <details><summary><b>02</b><span>내 공에 표시를 해요</span><i>＋</i></summary><p>같은 색 공이 많아요. 경기 전에 펜으로 점이나 선을 그리면 다른 사람의 공과 헷갈리지 않아요.</p></details>
+            <details><summary><b>03</b><span>공을 찾는 시간은 3분</span><i>＋</i></summary><p>찾기 시작한 뒤 3분 안에 찾지 못하면 분실구예요. 멀리 벗어났을 것 같다면 미리 “잠정구입니다”라고 말하고 한 공을 더 쳐 두면 시간을 아낄 수 있어요.</p></details>
+            <details><summary><b>04</b><span>경계 밖(OB)은 다시 쳐요</span><i>＋</i></summary><p>공 전체가 코스 경계 밖으로 나가면 1벌타를 더하고, 원래 쳤던 곳에서 다시 쳐요. 코스마다 적용하는 로컬 룰도 확인해요.</p></details>
+            <details><summary><b>05</b><span>빨간·노란 페널티 구역</span><i>＋</i></summary><p>공을 그대로 칠 수 있다면 쳐도 돼요. 어렵다면 보통 1벌타를 더하고 규칙에 맞는 구제 장소에서 새 공을 드롭해요. 빨간 구역은 옆으로 나오는 선택지도 있어요.</p></details>
+            <details><summary><b>06</b><span>그린에서는 표시 후 공을 들어요</span><i>＋</i></summary><p>퍼팅 그린에서는 공 뒤에 마커나 동전을 놓고 공을 들어 닦을 수 있어요. 공 자국 등 대부분의 손상도 합리적인 범위에서 고칠 수 있어요.</p></details>
+            <details><summary><b>07</b><span>벙커 모래는 미리 시험하지 않아요</span><i>＋</i></summary><p>치기 전에 채로 공 바로 앞뒤의 모래를 만지거나, 모래 상태를 시험하려고 만지면 안 돼요.</p></details>
+            <details><summary><b>08</b><span>모르면 먼저 물어봐요</span><i>＋</i></summary><p>상황마다 세부 규칙이 달라질 수 있어요. 경기 중에는 동반자나 경기 운영자에게 확인하고, 아래 공식 규칙 자료를 찾아보세요.</p></details>
+          </div>
+          <div class="source-strip">
+            <div><strong>더 정확히 알고 싶나요?</strong><span>규칙 설명은 2023년부터 적용된 USGA·R&amp;A 공식 골프 규칙을 기준으로 정리했습니다.</span></div>
+            <a href="https://www.usga.org/content/dam/usga/pdf/2023/rules/2023RulesPoster.pdf" target="_blank" rel="noopener">USGA 핵심 규칙 포스터 ↗</a>
+            <a href="https://www.randa.org/rog/the-rules-of-golf" target="_blank" rel="noopener">R&amp;A 공식 규칙집 ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="safety-section">
+        <div class="section-shell">
+          <div class="section-heading left">
+            <p class="eyebrow">SAFETY &amp; MANNERS</p>
+            <h2>잘 치는 사람은 배려도 잘해요</h2>
+          </div>
+          <div class="manners-grid">
+            <article><b>01</b><h3>주변을 먼저 확인해요</h3><p>채를 휘두르기 전 앞, 뒤, 옆에 사람이 없는지 확인해요.</p></article>
+            <article><b>02</b><h3>앞 팀을 기다려요</h3><p>내 공이 앞사람에게 닿을 수 있다면 절대 치지 않아요.</p></article>
+            <article><b>03</b><h3>다른 사람이 칠 때 조용히</h3><p>움직임과 소리를 줄이고, 공이 날아가는 방향을 함께 봐줘요.</p></article>
+            <article><b>04</b><h3>잔디와 모래를 정리해요</h3><p>뜯긴 잔디, 벙커 발자국, 그린 위 공 자국을 정리해요.</p></article>
+            <article><b>05</b><h3>빠르게 준비해요</h3><p>내 차례 전에 다음 샷을 생각하고, 공 찾기는 3분 안에 끝내요.</p></article>
+            <article><b>06</b><h3>“포어!”를 외쳐요</h3><p>공이 사람 쪽으로 갈 위험이 있으면 크게 “포어!”라고 알려요.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="practice" class="section-shell practice-section">
+        <div class="section-heading">
+          <p class="eyebrow">7-DAY CHALLENGE</p>
+          <h2>하루 15분, 첫 티샷 준비표</h2>
+          <p>체크하면 이 기기에 저장돼요. 공을 치지 않는 날에도 자세 연습은 할 수 있어요.</p>
+        </div>
+        <div class="progress-box">
+          <div><b id="progress-text">0 / 7 완료</b><span>서두르지 않아도 괜찮아요.</span></div>
+          <div class="progress-track"><i id="progress-bar"></i></div>
+        </div>
+        <div class="challenge-grid">
+          <label><input type="checkbox" data-day="1" /><span>DAY 1</span><strong>안전 규칙 소리 내어 읽기</strong><small>주변 확인, 앞 팀 기다리기, 포어 외우기</small></label>
+          <label><input type="checkbox" data-day="2" /><span>DAY 2</span><strong>공 없이 잡기와 서기 20번</strong><small>힘은 10점 중 4점, 발은 어깨너비</small></label>
+          <label><input type="checkbox" data-day="3" /><span>DAY 3</span><strong>작은 스윙으로 공 맞히기</strong><small>허리 높이까지만 움직여 공 30개 치기</small></label>
+          <label><input type="checkbox" data-day="4" /><span>DAY 4</span><strong>퍼팅 거리감 놀이</strong><small>1m, 3m, 5m 거리에 공 멈춰 보기</small></label>
+          <label><input type="checkbox" data-day="5" /><span>DAY 5</span><strong>칩샷으로 원 안에 보내기</strong><small>가까운 목표를 정하고 공 20개 보내기</small></label>
+          <label><input type="checkbox" data-day="6" /><span>DAY 6</span><strong>규칙 퀴즈 풀기</strong><small>틀린 문제는 규칙 카드에서 다시 찾기</small></label>
+          <label><input type="checkbox" data-day="7" /><span>DAY 7</span><strong>9홀 또는 연습장 즐기기</strong><small>점수보다 안전, 균형, 배려에 집중하기</small></label>
+        </div>
+      </section>
+
+      <section class="video-section">
+        <div class="section-shell">
+          <div class="section-heading">
+            <p class="eyebrow">OFFICIAL LEARNING LINKS</p>
+            <h2>영상과 공식 자료로 더 배우기</h2>
+            <p>동작은 글만 읽는 것보다 직접 보는 것이 좋아요. 규칙은 공식 자료에서 확인하면 더 정확해요.</p>
+          </div>
+          <div class="video-grid">
+            <a class="video-card feature" href="https://rules.usga.org/courses/rules-101/" target="_blank" rel="noopener">
+              <span class="video-thumb rules-thumb"><i>▶</i></span>
+              <div><small>USGA · 무료 온라인 과정</small><h3>Rules 101</h3><p>자주 만나는 상황을 영상과 설명으로 배우는 공식 입문 과정이에요.</p><b>공식 과정 보기 ↗</b></div>
+            </a>
+            <a class="video-card" href="https://www.usga.org/content/usga/home-page/videos/2018/09/12/2019-rules-of-golf-explained-penalty-areas-2.html" target="_blank" rel="noopener">
+              <span class="video-thumb water-thumb"><i>▶</i></span>
+              <div><small>USGA · 규칙 영상</small><h3>페널티 구역 이해하기</h3><p>물이 있는 곳에 공이 갔을 때 선택지를 배워요.</p><b>영상 보기 ↗</b></div>
+            </a>
+            <a class="video-card" href="https://www.usga.org/content/usga/home-page/rules-hub/education.html" target="_blank" rel="noopener">
+              <span class="video-thumb academy-thumb"><i>▶</i></span>
+              <div><small>USGA · 영상 자료실</small><h3>Rules Education</h3><p>사진, 애니메이션, 영상이 포함된 공식 학습 자료예요.</p><b>자료실 보기 ↗</b></div>
+            </a>
+          </div>
+          <p class="video-note">스윙 자세는 체형과 나이에 따라 달라질 수 있어요. 처음 배울 때는 가까운 연습장의 전문 코치에게 자세를 확인받는 것이 가장 좋습니다.</p>
+        </div>
+      </section>
+
+      <section id="quiz" class="section-shell quiz-section">
+        <div class="section-heading">
+          <p class="eyebrow">MINI QUIZ</p>
+          <h2>이제 골프 탐험대 퀴즈!</h2>
+          <p>정답을 하나 골라 보세요. 틀려도 괜찮아요. 바로 설명해 드릴게요.</p>
+        </div>
+        <div class="quiz-box">
+          <div class="quiz-top"><span id="quiz-count">문제 1 / 5</span><button id="quiz-reset" type="button">처음부터</button></div>
+          <h3 id="quiz-question"></h3>
+          <div id="quiz-options" class="quiz-options"></div>
+          <p id="quiz-feedback" class="quiz-feedback" aria-live="polite"></p>
+          <button id="quiz-next" class="button primary" type="button" disabled>다음 문제</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div><strong>첫 티샷</strong><p>골프가 처음인 모든 사람을 위한 쉬운 시작 안내서</p></div>
+      <div class="footer-links">
+        <a href="https://www.usga.org/rules-hub.html" target="_blank" rel="noopener">USGA Rules Hub</a>
+        <a href="https://www.randa.org/rog/the-rules-of-golf" target="_blank" rel="noopener">R&amp;A Rules of Golf</a>
+        <a href="#top">맨 위로 ↑</a>
+      </div>
+      <small>이 사이트는 초보자용 학습 자료입니다. 공식 경기에서는 대회 규정과 코스 로컬 룰을 함께 확인하세요.</small>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>
